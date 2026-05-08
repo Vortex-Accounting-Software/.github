@@ -1,7 +1,7 @@
 # Vortex Accounting Software
 
 <p align="center">
-  <img src="https://www.vortex.co.ke/logo.png" alt="Vortex Accounting Software Logo" width="220" />
+  <img src="https://avatars.githubusercontent.com/u/282909081?s=400&u=df579507ad17acd6237bbcf167cd713586df1b8e&v=4" alt="Vortex Accounting Software Logo" width="220" />
 </p>
 
 <p align="center">
